@@ -298,8 +298,8 @@
             "type": "text",
             "staticData": [
               {
-                "x": 2015,
-                "y": 133.8,
+                "x": 2016,
+                "y": 130.38,
                 "label": "Lignite"
               }
             ],
@@ -313,16 +313,16 @@
             "type": "text",
             "staticData": [
               {
-                "x": 2024,
-                "y": 0,
+                "x": 2018,
+                "y": 71.84,
                 "label": "Nuclear"
               }
             ],
             "x": "x",
             "y": "y",
             "text": "label",
-            "dy": -10,
-            "textAnchor": "end"
+            "dy": 16,
+            "textAnchor": "start"
           },
           {
             "type": "text",
