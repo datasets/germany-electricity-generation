@@ -313,8 +313,8 @@
             "type": "text",
             "staticData": [
               {
-                "x": 2016,
-                "y": 80.2,
+                "x": 2024,
+                "y": 0,
                 "label": "Nuclear"
               }
             ],
@@ -322,14 +322,14 @@
             "y": "y",
             "text": "label",
             "dy": -10,
-            "textAnchor": "start"
+            "textAnchor": "end"
           },
           {
             "type": "text",
             "staticData": [
               {
-                "x": 2025,
-                "y": 73.8,
+                "x": 2016,
+                "y": 35.7,
                 "label": "Solar"
               }
             ],
@@ -337,7 +337,7 @@
             "y": "y",
             "text": "label",
             "dy": 14,
-            "textAnchor": "end"
+            "textAnchor": "start"
           },
           {
             "type": "text",
